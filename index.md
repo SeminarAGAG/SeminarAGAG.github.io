@@ -32,7 +32,7 @@ XU Fei (Capital Normal Univ., Beijing);   &emsp; &emsp;  xuf##@math.ac.cn    &em
 
 
 
-**The next talk** on  <font color=blue> Monday, November 16, 2026, 16:30--17:30 (Beijing Time).</font>
+**The next talk** on  <font color=blue> Friday, November 27, 2026, 16:30--17:30 (Beijing Time).</font>
 
 
 
@@ -105,9 +105,9 @@ result generalises to broader classes of commutative algebraic groups.*
 
 Ref：
 
-
 [O. Overkamp, I. Vanni, Unirational algebraic groups and tame ramification](https://arxiv.org/abs/2604.18436)
 
+[Video](https://www.bilibili.com/video/BV1pYsA6yEWA)  (a little incomplete due to internet interruption)
 
 -----------------------------------------------------------------
 
