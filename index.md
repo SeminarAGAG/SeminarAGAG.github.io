@@ -63,19 +63,28 @@ Ref：
 -----------------------------------------------------------------
 
 
-**Date**: 27.11.2026 (dd.mm.yyyy)  **Time**:   (Beijing Time)
+**Date**: 27.11.2026 (dd.mm.yyyy)  **Time**: 16:30--17:30  (Beijing Time)
 
 or
 
-**Date**: 27.11.2026 (dd.mm.yyyy)  **Time**:   (Central European Winter Time)
+**Date**: 27.11.2026 (dd.mm.yyyy)  **Time**: 09:30--10:30  (Central European Winter Time)
 
 **Zoom Meeting ID**: available upon request
 
 **Speaker**: Florian Wilsch (Universität Göttingen)
 
-**Title**:  *TBA*
+**Title**:  *On everywhere locally soluble varieties in families over toric bases*
 
-**Abstract**:  *TBA*
+**Abstract**:  *Determining the asymptotic number of everywhere locally soluble varieties in families π: Y → X is a problem that has been the subject of much work 
+over the last decade, with guiding conjectures by Loughran and Smeets (2016) and by Loughran, Rome, and Sofos (2022). Much of the focus has been on fairly simple 
+base varieties X, with particular attention paid to various families over projective space, the original setting of the problem.*
+
+*Our main theorem takes such asymptotic formulas over projective (or affine) space, subject to some conditions, as input and produces new asymptotic formulas for 
+families over toric bases. Moreover, we work out several examples of concrete toric varieties, for which we spell out the conditions required of the input and 
+compare them to the prerequisites of the conjecture of Loughran, Rome, and Sofos. We find that the order of magnitude they predict remains true even in more 
+permissive settings than they envisioned.*
+
+*This is joint work with Vladimir Mitankin, Leo Schäfer, and Damaris Schindler.*
 
 Ref：
 
