@@ -32,7 +32,7 @@ XU Fei (Capital Normal Univ., Beijing);   &emsp; &emsp;  xuf##@math.ac.cn    &em
 
 
 
-**The next talk** on  <font color=blue> Friday, November 27, 2026, 16:30--17:30 (Beijing Time).</font>
+**The next talk** on  <font color=blue> Friday, December 4, 2026, 16:00--17:00 (Beijing Time).</font>
 
 
 
@@ -59,6 +59,9 @@ fields with respect to any anticanonical height. The proof is based on a general
 Manin's conjecture for sufficiently many height functions.*
 
 Ref：
+
+[C. Bernert, U. Derenthal, and F. Wilsch, Equidistribution and the torsor method](https://arxiv.org/abs/2607.14866)
+
 
 -----------------------------------------------------------------
 
@@ -88,6 +91,9 @@ permissive settings than they envisioned.*
 
 Ref：
 
+[V. Mitankin, L. Schäfer, D. Schindler, and F. Wilsch, On everywhere locally soluble varieties in families over toric bases](https://arxiv.org/abs/2609.01825)
+
+[Video](https://www.bilibili.com/video/BV1Xd1xzfEE5)
 
 -----------------------------------------------------------------
 
@@ -141,7 +147,7 @@ Ref：
 
 [V. Mitankin, J.Uhlemann, Local-global principles for semi-integral points on Markoff orbifold pairs](https://arxiv.org/abs/2411.02629)
 
-[Video](https://www.bilibili.com/video/BV1Ay4c6jETe)
+[Video](https://www.bilibili.com/video/BV1Ay4c6jETe)   (a little incomplete due to internet interruption)
 
 -----------------------------------------------------------------
 
