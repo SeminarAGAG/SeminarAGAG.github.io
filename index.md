@@ -62,6 +62,7 @@ Ref：
 
 [C. Bernert, U. Derenthal, and F. Wilsch, Equidistribution and the torsor method](https://arxiv.org/abs/2607.14866)
 
+According to the speaker's wishes, this talk was not video-recorded.
 
 -----------------------------------------------------------------
 
